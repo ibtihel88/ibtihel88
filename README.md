@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Ibtihal 👋
 
-<!--
-**ibtihel88/ibtihel88** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M1 AI student & Software Engineering (GL) graduate.  
+Interested in AI and web development.
 
-Here are some ideas to get you started:
+## 🎯 Interests
+- Artificial Intelligence & Machine Learning
+- Web Development
+- Software Architecture & Databases
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tools & Technologies
+- **AI & Data:** NumPy, pandas, scikit-learn, Matplotlib, Jupyter
+- **Web:** HTML, CSS, JavaScript, Django
+- **Databases & DevOps:** PostgreSQL, MongoDB, Docker, Git & GitHub
+
+## 📫 Contact
+- GitHub: [@ibtihel88](https://github.com/ibtihel88)
